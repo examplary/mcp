@@ -1,0 +1,13 @@
+{
+  "identifier": "examplary-mcp",
+  "name": "Examplary",
+  "version": "1.0.0",
+  "description": "Create tests and review results with your AI agent. Find, create and update tests, questions, practice spaces and results in Examplary, with your own permissions.",
+  "author": "Examplary",
+  "authorUrl": "https://examplary.ai",
+  "homepage": "https://examplary.ai/product/mcp",
+  "cloudEndpoint": "https://mcp.examplary.ai",
+  "category": "productivity",
+  "icon": "https://raw.githubusercontent.com/examplary/mcp/main/logo.png",
+  "tags": ["education", "assessment", "tests", "teachers", "remote"]
+}
